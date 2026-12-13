@@ -124,6 +124,13 @@
       "--verify",
       "trial-quilting"
     ],
+    "summary_argv": [
+      "python",
+      "tools/try_workflow.py",
+      "quilting",
+      "--summary",
+      "trial-quilting"
+    ],
     "verify_sample_argv": [
       "python",
       "tools/try_workflow.py",
@@ -131,6 +138,52 @@
       "--verify",
       "examples/verified/quilting/sample"
     ],
+    "local_source": {
+      "cwd": "repository-root",
+      "python": "3.12",
+      "run_argv": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "tools/try_workflow.py",
+        "quilting",
+        "--checkout",
+        "--out",
+        "local-quilting"
+      ],
+      "verify_argv": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "tools/try_workflow.py",
+        "quilting",
+        "--verify",
+        "local-quilting"
+      ],
+      "summary_argv": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "tools/try_workflow.py",
+        "quilting",
+        "--summary",
+        "local-quilting"
+      ],
+      "cli_prefix": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "tools/source_cli.py",
+        "quilting"
+      ],
+      "package_install": false,
+      "network_after_extraction": false,
+      "notes": "Uses local source. Creates a fresh output directory."
+    },
     "guide": "examples/verified/quilting/README.md",
     "receipt": "examples/verified/quilting/sample/workflow-result.json",
     "artifacts": [
