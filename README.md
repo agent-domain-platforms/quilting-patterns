@@ -1,8 +1,36 @@
 # Check a quilt pattern cutting list and fabric yardage by size
 
+## How much fabric does the larger grid need?
+
+The pattern lists 18 inches where 22½ are needed. Moving from 12 to 20 blocks requires 36 inches and preserves the other size. This example uses synthetic inputs.
+
+[audit-wrong-yardage.json](examples/verified/quilting/sample/audit-wrong-yardage.json) · [kit.json](examples/verified/quilting/sample/kit.json) · [Check results](examples/verified/quilting/sample/workflow-result.json) · [How it works](examples/verified/quilting/README.md)
+
 Recalculate cuts, assembly counts and purchases from a new quilt grid. Extract cutting rows from a text PDF with page and line evidence for review.
 
 agent-domain-quilting 0.1.0a2 is an experimental alpha. This source distribution is maintained from the [Agent Domain Platforms monorepo](https://github.com/agent-domain-platforms/agent-domain-platforms) and uses the same package and public release archives.
+
+[Input limits and commands](packages/quilting/README.md) · [Agent guide](skills/quilt-cutting-list/SKILL.md) · [Machine-readable index](capabilities.json)
+
+## Check the example offline
+
+Use Python 3.12 at the root of this checkout. These commands show requirements and compare the bundled files with the saved receipt. They need no package installation.
+
+```sh
+python tools/try_workflow.py quilting --plan
+python tools/try_workflow.py quilting --verify examples/verified/quilting/sample
+```
+
+### Repeat the workflow
+
+Use a fresh output directory. The run downloads and checks the archive, installs dependencies temporarily and writes local files. It uploads nothing.
+
+```sh
+python tools/try_workflow.py quilting --out trial-quilting
+python tools/try_workflow.py quilting --verify trial-quilting
+```
+
+If you tried it, you can [report an outcome or a blocker](https://github.com/agent-domain-platforms/agent-domain-platforms/issues/new?template=workflow.yml). Reports are public. Omit private files, paths and personal details. Agents need user permission to post.
 
 ## Try the included example
 

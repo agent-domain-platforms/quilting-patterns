@@ -96,5 +96,54 @@
       }
     }
   ],
-  "optional_skill": null
+  "optional_skill": "skills/quilt-cutting-list/SKILL.md",
+  "worked_example": {
+    "question": "How much fabric does the larger grid need?",
+    "before": "The pattern lists 18 inches where 22½ are needed",
+    "after": "Moving from 12 to 20 blocks requires 36 inches and preserves the other size",
+    "input_kind": "synthetic",
+    "runner": "Python 3.12",
+    "side_effects": "Run downloads a verified package, installs dependencies temporarily and creates local files. Plan and verify work offline.",
+    "plan_argv": [
+      "python",
+      "tools/try_workflow.py",
+      "quilting",
+      "--plan"
+    ],
+    "run_argv": [
+      "python",
+      "tools/try_workflow.py",
+      "quilting",
+      "--out",
+      "trial-quilting"
+    ],
+    "verify_argv": [
+      "python",
+      "tools/try_workflow.py",
+      "quilting",
+      "--verify",
+      "trial-quilting"
+    ],
+    "verify_sample_argv": [
+      "python",
+      "tools/try_workflow.py",
+      "quilting",
+      "--verify",
+      "examples/verified/quilting/sample"
+    ],
+    "guide": "examples/verified/quilting/README.md",
+    "receipt": "examples/verified/quilting/sample/workflow-result.json",
+    "artifacts": [
+      "examples/verified/quilting/sample/audit-wrong-yardage.json",
+      "examples/verified/quilting/sample/kit.json"
+    ],
+    "sha256": {
+      "examples/verified/quilting/sample/audit-original.json": "0a16af049dcb89edec4a52c3d98648e3f71b8b2726ee059170cc828139f660a5",
+      "examples/verified/quilting/sample/audit-wrong-yardage.json": "3d423f6e39dd1087cbaadcb85c1fa011507cfde5b4df484c301761d8d133cab6",
+      "examples/verified/quilting/sample/candidate.json": "1ce09046430c5c67c5ecd0595db7e13c5fc8a89a91139e3fd36f029c3f4d044d",
+      "examples/verified/quilting/sample/kit.json": "91973f919b8bfd087fd69065b6aeebfb77f1e120250d4f2198d91e9a815b4dc2",
+      "examples/verified/quilting/sample/verified-kit.json": "f4f404014aeb624fa572cfff934f1854f333137f017b50544ba569fd6495ed15",
+      "examples/verified/quilting/sample/workflow-result.json": "e2aec81ce2c94053f4ab6cb1c5f994d0980c8194f82fd3e88bc3fa4f041a7bc6"
+    }
+  }
 }
