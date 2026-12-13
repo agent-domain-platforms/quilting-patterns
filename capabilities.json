@@ -1,0 +1,92 @@
+{
+  "schema_version": "1",
+  "name": "quilting-patterns",
+  "status": "experimental-alpha",
+  "description": "Audit a structured quilt pattern before cutting fabric. Compare piece counts, finished dimensions and strip yardage across sizes with a local Python CLI. In the included example, a purchase of 18 inches falls short of the required 22½ inches.",
+  "relative_paths_base": "repository-root",
+  "repository": "https://github.com/agent-domain-platforms/agent-domain-platforms",
+  "distribution": {
+    "tag": "v0.1.0-alpha.7",
+    "source_commit": "a17a11d8a16fa0d82dbd6ec70ff1261b13236445",
+    "release_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.7",
+    "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/release-manifest.json",
+    "checksums_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/SHA256SUMS"
+  },
+  "platforms": [
+    {
+      "domain": "quilting",
+      "name": "agent-domain-quilting",
+      "version": "0.1.0a1",
+      "runtime": "python>=3.11",
+      "cli": "adp-quilting",
+      "capability": "packages/quilting/src/adp_quilting/capabilities.json",
+      "intent": "Reconcile quilt assembly counts, cutting quantities and fabric purchases. Resize one size while preserving the central panel, seam allowance and other size.",
+      "readme": "packages/quilting/README.md",
+      "source": "packages/quilting",
+      "license": "Apache-2.0",
+      "introduction": "https://github.com/agent-domain-platforms/agent-domain-platforms/blob/a17a11d8a16fa0d82dbd6ec70ff1261b13236445/docs/tasks/quilting.md",
+      "release_assets": [
+        {
+          "filename": "agent_domain_quilting-0.1.0a1-py3-none-any.whl",
+          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/agent_domain_quilting-0.1.0a1-py3-none-any.whl",
+          "sha256": "ef5b052b5405351eeb7905fcb3085aecff3d122150b336e522eb0390d16a0147",
+          "size_bytes": 19169
+        },
+        {
+          "filename": "agent_domain_quilting-0.1.0a1.tar.gz",
+          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/agent_domain_quilting-0.1.0a1.tar.gz",
+          "sha256": "75dfa85219768ed40faf0cc4488cb263862846043a9560c69fc21264d126d6ce",
+          "size_bytes": 23221
+        }
+      ],
+      "install_argv": [
+        "python",
+        "-m",
+        "pip",
+        "install",
+        "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/agent_domain_quilting-0.1.0a1-py3-none-any.whl"
+      ],
+      "capability_argv": [
+        "adp-quilting",
+        "capabilities"
+      ],
+      "capability_response_pointer": "",
+      "prerequisites": [
+        {
+          "kind": "language-runtime",
+          "requirement": "python>=3.11"
+        },
+        {
+          "kind": "filesystem",
+          "requirement": "Writable local directory and a single writer per state file"
+        }
+      ],
+      "released_capability_url": "https://raw.githubusercontent.com/agent-domain-platforms/agent-domain-platforms/v0.1.0-alpha.7/packages/quilting/src/adp_quilting/capabilities.json",
+      "selection_hints": {
+        "task_phrases": [
+          "Audit quilt cutting tables and resize one quilt",
+          "Reconcile quilt assembly counts, cutting quantities and fabric purchases. Resize one size while preserving the central panel, seam allowance and other size."
+        ],
+        "accepted_inputs": [
+          "Structured rectangular quilt tables with two sizes, a fixed center panel and quarter-inch seams",
+          "Strip cuts with explicit fabric width and direction"
+        ],
+        "outputs": [
+          "Row-level findings, resize candidate, committed kit and cutting tables"
+        ],
+        "choose_other_route_when": [
+          "A pattern PDF or an image needs extraction",
+          "Curves, motif matching or a global fabric nesting solution are required"
+        ],
+        "contract": "Check the versioned capability file before installation."
+      },
+      "source_distribution": {
+        "kind": "monorepo",
+        "domain": "quilting",
+        "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/tree/v0.1.0-alpha.7/packages/quilting",
+        "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.7/release-manifest.json"
+      }
+    }
+  ],
+  "optional_skill": null
+}
