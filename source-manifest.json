@@ -24,7 +24,7 @@
   },
   "generator": {
     "path": "tools/build_domain_distributions.py",
-    "sha256": "b698dee9f6337c8c8786e7d7035c6d166980779d45d95307fc6d12b3e3a3ac1f"
+    "sha256": "6f7ab80f063cfb06d3305cb5fb286cdbb9f70a0b4ae536ecbe70fbc72b25d1b9"
   },
   "files": {
     ".gitattributes": {
@@ -43,10 +43,10 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "README.md": {
-      "sha256": "4717e5498be0a2827bda0a2b0e1f62ec74b7c6172f46f5779e5eab6168e09190"
+      "sha256": "e42547afcbf3c7c7430e0553275f1ed2abc484e2a18cc00323bb00af557d8e9c"
     },
     "capabilities.json": {
-      "sha256": "89289362d3100cbd7ed22863f7319d8e5d51b63d070550003390eca4295e262b"
+      "sha256": "6df6cf39bae8a42bfbc991a5ecf7c5b5779acc0eeec5d5cdf547834315d8de65"
     },
     "examples/verified/quilting/README.md": {
       "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
@@ -87,6 +87,9 @@
       "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
       "source_path": "examples/verified/quilting/sample/workflow-result.json",
       "sha256": "e2aec81ce2c94053f4ab6cb1c5f994d0980c8194f82fd3e88bc3fa4f041a7bc6"
+    },
+    "first-check.json": {
+      "sha256": "8be59222b50ab8861e53a8b9b1b7c9b547c2f73e7bf579632c9fa7c2fb79aa61"
     },
     "packages/quilting/LICENSE": {
       "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
@@ -218,5 +221,13 @@
       "source_path": "tools/try_workflow.py",
       "sha256": "16feeb3a8241e082d9e58435a8801018b48acac05dcab6a31402b2d811c48caf"
     }
+  },
+  "first_check": {
+    "base_commit": "5eaaacf58e575ce589e3daa7192fdf0daaa77772",
+    "base_path": "site/tasks/quilting/first-check.json",
+    "inputs_path": "docs/first-checks/inputs/quilting.json",
+    "inputs_sha256": "ca1c03cc5409897ac5c5997e912e330fb584909640f799b02c506d8427c16074",
+    "helper": "tools/first_checks.py",
+    "helper_sha256": "d70318d15e7eb1a247021c5f523ed66a9bad2f7fea0c3d4a1c9fade78718e8e1"
   }
 }

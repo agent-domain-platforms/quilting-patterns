@@ -198,5 +198,19 @@
       "examples/verified/quilting/sample/verified-kit.json": "f4f404014aeb624fa572cfff934f1854f333137f017b50544ba569fd6495ed15",
       "examples/verified/quilting/sample/workflow-result.json": "e2aec81ce2c94053f4ab6cb1c5f994d0980c8194f82fd3e88bc3fa4f041a7bc6"
     }
+  },
+  "first_check": {
+    "path": "first-check.json",
+    "sha256": "8be59222b50ab8861e53a8b9b1b7c9b547c2f73e7bf579632c9fa7c2fb79aa61",
+    "guide": "https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#your-files",
+    "version_check": {
+      "argv": [
+        "adp-quilting",
+        "capabilities"
+      ],
+      "json_pointer": "/version",
+      "expected": "0.1.0a2",
+      "stop_on_mismatch": true
+    }
   }
 }

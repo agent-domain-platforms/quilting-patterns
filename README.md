@@ -14,6 +14,20 @@ agent-domain-quilting 0.1.0a2 is an experimental alpha. This source distribution
 
 [Input limits and commands](packages/quilting/README.md) · [Agent guide](skills/quilt-cutting-list/SKILL.md) · [Machine-readable index](capabilities.json)
 
+## Check your inputs
+
+Use [first-check.json](first-check.json) to compare your files with this version's supported inputs.
+The [online guide](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#your-files) also links to the release and examples.
+Before opening files, run the version check in the JSON guide. Stop if
+`/version` is missing or differs from
+`0.1.0a2`.
+
+For a local trial, start with these synthetic source files. Source digests in the JSON guide cover the
+originals. Use fresh copies and review all conditions before running each command.
+
+- [examples/valid-original.json](packages/quilting/examples/valid-original.json) → quilt-pattern.json. Copy this two-size pattern byte for byte. Its dimensions are integer eighth-inches, and it serves as the reference for both commands.
+- [examples/cuts-pipe.pdf](packages/quilting/examples/cuts-pipe.pdf) → cutting-list.pdf. Optional. Copy this upright text PDF only for the optional PDF review. It uses inch labels and explicit size IDs, and requires the installed quilting CLI with the PDF extra (.[pdf]).
+
 ## Check the example offline
 
 Use Python 3.12 at the root of this checkout. These commands show requirements and compare the bundled files with the saved receipt. They need no package installation.
@@ -57,6 +71,10 @@ adp-quilting audit examples/wrong-yardage.json
 ```
 
 Read the valid field and findings. The supplied table fails its fabric check.
+
+## Existing-tool integration example
+
+[Compare an Excel cutting list with the accepted kit in openpyxl](https://agent-domain-platforms.github.io/agent-domain-platforms/integrations/openpyxl-quilting/) provides runnable source, tested versions and explicit interoperability limits. The maintainers publish the [example source](https://github.com/agent-domain-platforms/agent-domain-platforms/tree/main/integrations/openpyxl-quilting) separately from this release snapshot.
 
 ## Supported inputs
 
