@@ -2,228 +2,253 @@
   "schema_version": "1",
   "canonical_repository": "https://github.com/agent-domain-platforms/agent-domain-platforms",
   "package": {
-    "tag": "v0.1.0-alpha.9",
-    "commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+    "tag": "v0.1.0-alpha.10",
+    "commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
     "path": "packages/quilting"
   },
   "catalog": {
-    "tag": "v0.1.0-alpha.9",
-    "commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+    "tag": "v0.1.0-alpha.10",
+    "commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
     "path": "capabilities.json"
   },
   "skill": {
-    "tag": "skills-v0.1.4",
-    "commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+    "tag": "skills-v0.1.5",
+    "commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
     "path": "skills/quilt-cutting-list"
   },
   "example": {
-    "tag": "skills-v0.1.4",
-    "commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+    "tag": "skills-v0.1.5",
+    "commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
     "path": "examples/verified/quilting",
     "catalog": "site/catalog.json"
   },
   "generator": {
     "path": "tools/build_domain_distributions.py",
-    "sha256": "6f7ab80f063cfb06d3305cb5fb286cdbb9f70a0b4ae536ecbe70fbc72b25d1b9"
+    "sha256": "29a20bbaad9a6d4652e40a33fffc1d037ee7625fb1a181d51a95f60a418244c7"
   },
   "files": {
     ".gitattributes": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": ".gitattributes",
       "sha256": "79fba5133d12b0c2ccfb1142a45c1704fc7724ea024272f5b0a67bb7730965fd"
     },
     ".gitignore": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": ".gitignore",
       "sha256": "1fdeb0425839191c2c45a87053979718d505604bc9d51ea6b7536dad27b62804"
     },
     "LICENSE": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "README.md": {
-      "sha256": "e42547afcbf3c7c7430e0553275f1ed2abc484e2a18cc00323bb00af557d8e9c"
+      "sha256": "cf5ac1331aab56b67fdf75c7f67c1d214cf270673a661020b58dd672c3bf2601"
     },
     "capabilities.json": {
-      "sha256": "6df6cf39bae8a42bfbc991a5ecf7c5b5779acc0eeec5d5cdf547834315d8de65"
+      "sha256": "b198b7a51c4c00c6f6b968826eca3dc0668ea0f735d227faec7c4625908aa953"
     },
     "examples/verified/quilting/README.md": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/README.md",
       "sha256": "e588b82eb3b35d8e251b5197d5494c2eb7aad64825a63e996604bebd32535997"
     },
     "examples/verified/quilting/run.py": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/run.py",
       "sha256": "ca5433ff8214b58bd1540ec0c7fd80502ad9ff7674a42a06316f43662e2082d5"
     },
     "examples/verified/quilting/sample/audit-original.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/audit-original.json",
       "sha256": "0a16af049dcb89edec4a52c3d98648e3f71b8b2726ee059170cc828139f660a5"
     },
     "examples/verified/quilting/sample/audit-wrong-yardage.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/audit-wrong-yardage.json",
       "sha256": "3d423f6e39dd1087cbaadcb85c1fa011507cfde5b4df484c301761d8d133cab6"
     },
     "examples/verified/quilting/sample/candidate.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/candidate.json",
       "sha256": "1ce09046430c5c67c5ecd0595db7e13c5fc8a89a91139e3fd36f029c3f4d044d"
     },
     "examples/verified/quilting/sample/kit.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/kit.json",
       "sha256": "91973f919b8bfd087fd69065b6aeebfb77f1e120250d4f2198d91e9a815b4dc2"
     },
     "examples/verified/quilting/sample/verified-kit.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/verified-kit.json",
       "sha256": "f4f404014aeb624fa572cfff934f1854f333137f017b50544ba569fd6495ed15"
     },
     "examples/verified/quilting/sample/workflow-result.json": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "examples/verified/quilting/sample/workflow-result.json",
-      "sha256": "e2aec81ce2c94053f4ab6cb1c5f994d0980c8194f82fd3e88bc3fa4f041a7bc6"
+      "sha256": "daf2c19c1b6d93c82630197d9a446659dc39375ec9e543544dc01a66be2f331e"
     },
     "first-check.json": {
-      "sha256": "8be59222b50ab8861e53a8b9b1b7c9b547c2f73e7bf579632c9fa7c2fb79aa61"
+      "sha256": "df30937a26736259100cb800132decbd3ed6f996b78969e1588fbe6044ef5d5a"
     },
     "packages/quilting/LICENSE": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "packages/quilting/MANIFEST.in": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/MANIFEST.in",
       "sha256": "3a94660cc433c3c56aebb62e8ada0e8f26b4f94672bae51289554ae594bade68"
     },
     "packages/quilting/README.md": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/README.md",
-      "sha256": "51cda75a2ec42fab303d845ee8107d43a535c4a2d08d93203f6b5f1f498809a8"
+      "sha256": "2ff19d0db7b9990919f96414c621f7697dcf1e3f0924805035e0a0752fc0cec8"
     },
     "packages/quilting/THIRD_PARTY_NOTICES.md": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/THIRD_PARTY_NOTICES.md",
       "sha256": "83b54e7884978fb3d6dd71cb80892c1b249f536578578f33182116b009519bee"
     },
     "packages/quilting/capabilities.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/capabilities.json",
-      "sha256": "6a843d029f17ac78eb040102abeee20593398c5ba7b940558e2c6f557e5001de"
+      "sha256": "c7745314ec94968628bc8c6fc9ca39d8bce8e5995a61d72b570ed81942e89599"
     },
     "packages/quilting/examples/cuts-columns.pdf": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/cuts-columns.pdf",
       "sha256": "4e27044e2590b4e87020ec27376bc326b5da80a93c57b37dcaab1b7e6af5cc0f"
     },
     "packages/quilting/examples/cuts-pipe.pdf": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/cuts-pipe.pdf",
       "sha256": "423684bb6add7547c910c368504f1836973e365938f1e61182da94429aaf6cc1"
     },
     "packages/quilting/examples/resize-small.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/resize-small.json",
       "sha256": "ae29e67341cdc6f311d1d8277bfece0d473df64e1e81af62633568aca754daaf"
     },
+    "packages/quilting/examples/trim-measurements.json": {
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_path": "packages/quilting/examples/trim-measurements.json",
+      "sha256": "40c2859f93a3f4a55df695dc3dc731ab0f4869c6e37dccbd40ee0010d1e143d9"
+    },
     "packages/quilting/examples/valid-original.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/valid-original.json",
       "sha256": "994792d4fa5a7b5b2c344a9ae8ac1cc7f9aa5711cb8db93797d8fbc65efc1764"
     },
     "packages/quilting/examples/valid-revised.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/valid-revised.json",
       "sha256": "8b088b5b77d990442e28072dd9850b6db8fe6ab3f65fb1a9a5afddc4e7733005"
     },
     "packages/quilting/examples/wrong-count.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/wrong-count.json",
       "sha256": "74b30765f54628656f054e4d87ff4593e8a3a795ced31a7c5386688384cb6790"
     },
     "packages/quilting/examples/wrong-size.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/wrong-size.json",
       "sha256": "21fc0e1d2633f1e733e78337a3f0f571a43f97b03e0f733ffee55e109e36eed3"
     },
     "packages/quilting/examples/wrong-yardage.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/examples/wrong-yardage.json",
       "sha256": "48d164770055dc66774ce00ffbd7e94dfcb9152438415cd36f7a0e646219bea5"
     },
     "packages/quilting/pyproject.toml": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/pyproject.toml",
-      "sha256": "f44243ea267dd3306b9a61a7e28b51fbdae04f94a17ad67f7181b4706fd65087"
+      "sha256": "e2c654153a05702396b0b7cd32f80eed2d4c18e71f6e459ee3ab421747d84b2c"
     },
     "packages/quilting/src/adp_quilting/__init__.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/__init__.py",
       "sha256": "5f2882b697dd6b36ddc3ec7f66cd77ab4c728d5d72c9e66189c620ffae1762e0"
     },
     "packages/quilting/src/adp_quilting/audit.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/audit.py",
-      "sha256": "0001ead54cfcfdc7046f2ae7735cd961e64a86e8bd5e766c0ad34ddb54edac6b"
+      "sha256": "654e9038280d8c2850b7fbd737448313d4de778abe340270348fc4db0a330fda"
     },
     "packages/quilting/src/adp_quilting/capabilities.json": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/capabilities.json",
-      "sha256": "6a843d029f17ac78eb040102abeee20593398c5ba7b940558e2c6f557e5001de"
+      "sha256": "c7745314ec94968628bc8c6fc9ca39d8bce8e5995a61d72b570ed81942e89599"
     },
     "packages/quilting/src/adp_quilting/cli.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/cli.py",
-      "sha256": "ba9c948dd3b18e5d4d6d3d42255f522609d2f5bba049a976af3068d0e8048035"
+      "sha256": "0b4e2e419c7f46b445ad46e3fdf1ace987a1cc40a6e85516133a2d0840d07f3d"
     },
     "packages/quilting/src/adp_quilting/contract.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/contract.py",
-      "sha256": "3df800231544f117f3a2f69a6fbbd0963670f35188fb9f72ec5eff5674902d69"
+      "sha256": "629c0cfdc61e4f41fdfdc6f79e2556c87a9699d57e0bebaee2c2d54d57975304"
     },
     "packages/quilting/src/adp_quilting/pdf_review.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/pdf_review.py",
       "sha256": "14382c35f9044a1338ec01dff8f39b2005d5e811c2f05f2246e251e18af376ce"
     },
     "packages/quilting/src/adp_quilting/store.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/src/adp_quilting/store.py",
-      "sha256": "177a8b8b28dee583cdb95859a54eb7f157559ac610d1bf102435bfdfad5559e0"
+      "sha256": "1792bf73304fb3edd61adf23b9268454581d780b7d4eaba6e0fdca27a69eb0f0"
+    },
+    "packages/quilting/src/adp_quilting/trim.py": {
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_path": "packages/quilting/src/adp_quilting/trim.py",
+      "sha256": "fb648724e6c02fac61d7084c7584826278b62933b436395048734fa6458643cd"
+    },
+    "packages/quilting/src/adp_quilting/widths.py": {
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_path": "packages/quilting/src/adp_quilting/widths.py",
+      "sha256": "cec0dded5a06400ec1cd058b93fe344820decd44d0ae6f8352ea45f9e77e3664"
     },
     "packages/quilting/tests/test_grid_pdf.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/tests/test_grid_pdf.py",
-      "sha256": "31fd3ef780e57cbb2835e232c7947951d1802b85383961a56a61a68ce62665d6"
+      "sha256": "6f03e6c7bf7fd61bb281ffe122ce0621d7402ff95dc8e692e620ba4db1ca228f"
+    },
+    "packages/quilting/tests/test_trim.py": {
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_path": "packages/quilting/tests/test_trim.py",
+      "sha256": "d692b4d08c93c6674a2e9480e90598e299f3b5070ff41ecb2735d477f44b3e4a"
+    },
+    "packages/quilting/tests/test_widths.py": {
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_path": "packages/quilting/tests/test_widths.py",
+      "sha256": "5ea0267c15202d7be115ced940f60b1689a730bff149cd9e682024b416c9585f"
     },
     "packages/quilting/tests/test_workflows.py": {
-      "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "packages/quilting/tests/test_workflows.py",
       "sha256": "b7e518166876f48ea8591a6e1d0c639ceab07cfae490a4ecabe8310275ad46c9"
     },
     "skills/quilt-cutting-list/SKILL.md": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "skills/quilt-cutting-list/SKILL.md",
-      "sha256": "cadfbd26b043c80ade1cff02d7b146467b297aebf6319d8544bc6ea62ac9e4c7"
+      "sha256": "cf5373b79214cd372fad957a0b444e860bc885ac0adf3fb10d895a24d160c946"
     },
     "tools/source_cli.py": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "tools/source_cli.py",
       "sha256": "4b3b73d1a6955bd15e971686e3090db15ce460d494856a1a655e6322ac35da5e"
     },
     "tools/try_workflow.py": {
-      "source_commit": "179f7463e95366e89d1ffb6c6e530c9964080c50",
+      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
       "source_path": "tools/try_workflow.py",
       "sha256": "16feeb3a8241e082d9e58435a8801018b48acac05dcab6a31402b2d811c48caf"
     }
   },
   "first_check": {
-    "base_commit": "5eaaacf58e575ce589e3daa7192fdf0daaa77772",
+    "base_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
     "base_path": "site/tasks/quilting/first-check.json",
     "inputs_path": "docs/first-checks/inputs/quilting.json",
     "inputs_sha256": "ca1c03cc5409897ac5c5997e912e330fb584909640f799b02c506d8427c16074",

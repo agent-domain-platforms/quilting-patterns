@@ -6,37 +6,37 @@
   "relative_paths_base": "repository-root",
   "repository": "https://github.com/agent-domain-platforms/agent-domain-platforms",
   "distribution": {
-    "tag": "v0.1.0-alpha.9",
-    "source_commit": "4b6ef1711a040f9af9815b120792714997d471dc",
-    "release_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.9",
-    "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/release-manifest.json",
-    "checksums_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/SHA256SUMS"
+    "tag": "v0.1.0-alpha.10",
+    "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+    "release_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.10",
+    "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/release-manifest.json",
+    "checksums_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/SHA256SUMS"
   },
   "platforms": [
     {
       "domain": "quilting",
       "name": "agent-domain-quilting",
-      "version": "0.1.0a2",
+      "version": "0.1.0a3",
       "runtime": "python>=3.11",
       "cli": "adp-quilting",
       "capability": "packages/quilting/src/adp_quilting/capabilities.json",
-      "intent": "Recalculate cuts, assembly counts and purchases from a new quilt grid. Extract cutting rows from a text PDF with page and line evidence for review.",
+      "intent": "Audit a quilt pattern by size. Check a cutting list, block counts and fabric yardage, resize one grid without changing the other size and review rows from a text PDF.",
       "readme": "packages/quilting/README.md",
       "source": "packages/quilting",
       "license": "Apache-2.0",
-      "introduction": "https://github.com/agent-domain-platforms/agent-domain-platforms/blob/4b6ef1711a040f9af9815b120792714997d471dc/docs/tasks/quilting.md",
+      "introduction": "https://github.com/agent-domain-platforms/agent-domain-platforms/blob/97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8/docs/tasks/quilting.md",
       "release_assets": [
         {
-          "filename": "agent_domain_quilting-0.1.0a2-py3-none-any.whl",
-          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/agent_domain_quilting-0.1.0a2-py3-none-any.whl",
-          "sha256": "13b0c245efa68dc8ccd653b3643526290b64f438c38af7f3261696aafd8472ad",
-          "size_bytes": 24458
+          "filename": "agent_domain_quilting-0.1.0a3-py3-none-any.whl",
+          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3-py3-none-any.whl",
+          "sha256": "b0477487b12e3c4b5d597b4070a2171da2e006289040347f402f21482c3dd5d8",
+          "size_bytes": 30679
         },
         {
-          "filename": "agent_domain_quilting-0.1.0a2.tar.gz",
-          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/agent_domain_quilting-0.1.0a2.tar.gz",
-          "sha256": "720c62285b71757a32c961e354e5726f4cbe7c5a8e3b2f199d06e4ebe03c8a6a",
-          "size_bytes": 33889
+          "filename": "agent_domain_quilting-0.1.0a3.tar.gz",
+          "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3.tar.gz",
+          "sha256": "8640311eb6c57652b297100d37230d31c5f129bd2f6d2be17e1f642b57410a12",
+          "size_bytes": 44498
         }
       ],
       "install_argv": [
@@ -44,7 +44,7 @@
         "-m",
         "pip",
         "install",
-        "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/agent_domain_quilting-0.1.0a2-py3-none-any.whl"
+        "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3-py3-none-any.whl"
       ],
       "capability_argv": [
         "adp-quilting",
@@ -65,7 +65,7 @@
           "requirement": "Install the pdf extra for text PDF inspection."
         }
       ],
-      "released_capability_url": "https://raw.githubusercontent.com/agent-domain-platforms/agent-domain-platforms/v0.1.0-alpha.9/packages/quilting/src/adp_quilting/capabilities.json",
+      "released_capability_url": "https://raw.githubusercontent.com/agent-domain-platforms/agent-domain-platforms/v0.1.0-alpha.10/packages/quilting/src/adp_quilting/capabilities.json",
       "selection_hints": {
         "task_phrases": [
           "Recalculate cuts, assembly counts and purchases from a new quilt grid",
@@ -91,8 +91,8 @@
       "source_distribution": {
         "kind": "monorepo",
         "domain": "quilting",
-        "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/tree/v0.1.0-alpha.9/packages/quilting",
-        "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/release-manifest.json"
+        "url": "https://github.com/agent-domain-platforms/agent-domain-platforms/tree/v0.1.0-alpha.10/packages/quilting",
+        "manifest_url": "https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/release-manifest.json"
       }
     }
   ],
@@ -196,12 +196,12 @@
       "examples/verified/quilting/sample/candidate.json": "1ce09046430c5c67c5ecd0595db7e13c5fc8a89a91139e3fd36f029c3f4d044d",
       "examples/verified/quilting/sample/kit.json": "91973f919b8bfd087fd69065b6aeebfb77f1e120250d4f2198d91e9a815b4dc2",
       "examples/verified/quilting/sample/verified-kit.json": "f4f404014aeb624fa572cfff934f1854f333137f017b50544ba569fd6495ed15",
-      "examples/verified/quilting/sample/workflow-result.json": "e2aec81ce2c94053f4ab6cb1c5f994d0980c8194f82fd3e88bc3fa4f041a7bc6"
+      "examples/verified/quilting/sample/workflow-result.json": "daf2c19c1b6d93c82630197d9a446659dc39375ec9e543544dc01a66be2f331e"
     }
   },
   "first_check": {
     "path": "first-check.json",
-    "sha256": "8be59222b50ab8861e53a8b9b1b7c9b547c2f73e7bf579632c9fa7c2fb79aa61",
+    "sha256": "df30937a26736259100cb800132decbd3ed6f996b78969e1588fbe6044ef5d5a",
     "guide": "https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#your-files",
     "version_check": {
       "argv": [
@@ -209,7 +209,7 @@
         "capabilities"
       ],
       "json_pointer": "/version",
-      "expected": "0.1.0a2",
+      "expected": "0.1.0a3",
       "stop_on_mismatch": true
     }
   }

@@ -4,7 +4,11 @@
 
 ## Install
 
-From this package directory, run `python -m pip install .`. You can also install a locally built wheel with `python -m pip install path/to/agent_domain_quilting-0.1.0a2-py3-none-any.whl`. Install `python -m pip install ".[pdf]"` for PDF review. The base CLI and Python API use the standard library. PDF review uses pypdf and runs offline after installation. The examples are included in the source distribution.
+The target repository prerelease `v0.1.0-alpha.10` is planned to ship the Python package `agent-domain-quilting` at version `0.1.0a3`. [Release](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.10) · [Wheel](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3-py3-none-any.whl) · [Source archive](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3.tar.gz) · [Release manifest](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/release-manifest.json) · [SHA256SUMS](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/SHA256SUMS)
+
+Once the target release is published, match the wheel filename and package version to the manifest, then compare its SHA-256 with the manifest and `SHA256SUMS`. Stop if any value differs. Install the verified wheel in your virtual environment with `python -m pip install ./agent_domain_quilting-0.1.0a3-py3-none-any.whl`. Run `adp-quilting capabilities` from that environment and stop unless the JSON reports `package: "agent-domain-quilting"` and `version: "0.1.0a3"`.
+
+For local development, run `python -m pip install .` from this package directory or install a wheel built from your checkout. Use `python -m pip install ".[pdf]"` for optional PDF review. The base CLI and Python API use the standard library. PDF review uses pypdf and runs offline after installation. The examples are included in the source distribution.
 
 ## Audit the tables
 
@@ -17,6 +21,32 @@ adp-quilting audit examples/wrong-size.json
 ```
 
 `audit` derives all three tables from the grid, panel, seams, and fabrics. Compare each finding's `path`, `size_id`, `expected`, and `observed` against the submitted row. Paths index the original JSON arrays starting at zero. A well-formed disagreement returns exit code 0 and `"valid": false`, so an automated caller can read the findings. Invalid arguments and unsupported input return exit code 2 and an `error` object on stdout.
+
+## Compare usable fabric widths
+
+From the package directory, run this example with the CLI built from this checkout. The Alpha 9 wheel predates the comparison command.
+
+```sh
+adp-quilting compare-fabric-widths examples/valid-revised.json small blocks 272 271
+```
+
+The last two arguments are usable widths in integer eighth-inches. For 20 cuts measuring 8½ × 6½ inches and a 4½-inch buying increment, 34 inches yields 5 strips, 32½ consumed inches and 36 purchase inches. At 33⅞ inches, read 7 strips, 45½ consumed inches and 49½ purchase inches. The JSON reports both scenarios in input order. When a cut cannot fit across the width, that scenario has `feasible: false` and `findings`; the other scenario can still be evaluated. Invalid arguments and an unusable grid produce JSON errors with exit code 2.
+
+The calculation derives cuts from the specified size's grid and fabric. Each piece group uses its own strips in the declared direction. The command reads the JSON and prints a report. You can repeat it with the same inputs without a store or operation ID. Use `audit` separately to check the pattern's published tables. The comparison assumes one continuous usable width per scenario and excludes rotation, nesting, offcut reuse, and physical fabric behavior.
+
+A scenario that would emit an integer above 9,007,199,254,740,991 is reported as infeasible with `derived_integer_out_of_range`. Its `paths` identify the affected fields relative to that scenario. The other width is still evaluated.
+
+## Check measured block dimensions
+
+Run this read-only check with the CLI built from this checkout. The Alpha 9 wheel predates this command.
+
+```sh
+adp-quilting check-trim examples/trim-measurements.json
+```
+
+Use integer eighth-inches throughout. Set `target.basis` to `finished` and provide `width`, `height`, and the per-edge `seam_allowance`. The command adds that allowance once on each opposing edge. For `basis: "trim"`, give the seam-inclusive width and height and omit the allowance. List each measured block once with a unique ID and both axes. Pass `-` as the file argument to read JSON from stdin.
+
+The sample's 12-inch finished target and ¼-inch allowance give a 12½-inch trim target. A block measured at 10½ × 11 inches has shortfalls of 2 and 1½ inches. The report returns `measured` and `shortfall` per axis. A zero shortfall means the measurement equals or exceeds the target on that axis. Exit code 0 means the comparison ran. Ambiguous or invalid inputs return a JSON error with exit code 2. The check uses dimensions only. It leaves the input and stored revisions untouched.
 
 ## Resize one size, then export
 
@@ -39,6 +69,14 @@ adp-quilting verify-export kit.json
 ```
 
 `propose-grid BASE SIZE_ID COLUMNS ROWS --operation-id ID` generates the assembly, cutting and purchase tables for one size. Its `generation` record shows the before/after tables, pieces per strip, strip counts, fabric widths and purchase increments, seam allowance, and center panel. In the example the block count goes from 12 to 20 and the block fabric purchase from 22½ to 36 inches. A candidate must still pass validation and be selected before commit.
+
+The alternatives preview is available from this source checkout. The Alpha 9 wheel reports the centering error without previews.
+
+Before proposing the valid 6×4 grid above, you can try `adp-quilting --store quilt.sqlite propose-grid "$base" small 5 4 --operation-id try-odd-grid`. Exit code 2 and `error.code: grid_invalid` indicate that the proposed grid cannot center the panel. Read `error.alternatives` for the nearest feasible narrower and wider grids at the requested row count, in that order when both exist. Each preview lists the block count, strip plan and rounded purchases in eighth-inches. In this example, 4×4 is the current grid and 6×4 previews 20 blocks and 36 inches of block fabric. If the row count prevents centering, the list is empty. A size or numeric limit can leave only one option.
+
+The rejection records a receipt and leaves the candidate list, selection and committed revision intact. Replay the same request with its original operation ID to recover that receipt. To apply 6×4, submit it as a new proposal with a new operation ID on the current base, then follow the validation and commit sequence above. A preview marked `is_current_grid` already matches the committed size.
+
+`propose-grid` checks that the stored base revision matches its content reference before it computes a candidate or alternatives. A missing, malformed or mismatched base record returns `base_integrity_error` with exit code 2. Inspect or restore the store before retrying. This error creates no candidate or receipt. Replaying a saved candidate or alternatives also checks the referenced base, including a historical base.
 
 Use `propose "$base" examples/resize-small.json --operation-id manual-resize` with the same `--store` prefix if you have an independently authored replacement row. The commit records its parent, candidate, validation, and changed size. The shared panel, blocks, fabrics and seam allowance and the other size are preserved. Use `inspect [ref]` with the store to retrieve historical records or omit the reference to read the head.
 

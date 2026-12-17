@@ -10,7 +10,7 @@ The pattern lists 18 inches where 22½ are needed. Moving from 12 to 20 blocks r
 
 Recalculate cuts, assembly counts and purchases from a new quilt grid. Extract cutting rows from a text PDF with page and line evidence for review.
 
-agent-domain-quilting 0.1.0a2 is an experimental alpha. This source distribution is maintained from the [Agent Domain Platforms monorepo](https://github.com/agent-domain-platforms/agent-domain-platforms) and uses the same package and public release archives.
+agent-domain-quilting 0.1.0a3 is an experimental alpha. This source distribution is maintained from the [Agent Domain Platforms monorepo](https://github.com/agent-domain-platforms/agent-domain-platforms) and uses the same package and public release archives.
 
 [Input limits and commands](packages/quilting/README.md) · [Agent guide](skills/quilt-cutting-list/SKILL.md) · [Machine-readable index](capabilities.json)
 
@@ -20,7 +20,7 @@ Use [first-check.json](first-check.json) to compare your files with this version
 The [online guide](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#your-files) also links to the release and examples.
 Before opening files, run the version check in the JSON guide. Stop if
 `/version` is missing or differs from
-`0.1.0a2`.
+`0.1.0a3`.
 
 For a local trial, start with these synthetic source files. Source digests in the JSON guide cover the
 originals. Use fresh copies and review all conditions before running each command.
@@ -84,12 +84,14 @@ Read the valid field and findings. The supplied table fails its fabric check.
 
 ## Compose operations
 
+- Compare alternative column counts around a fixed center panel.
+- Experimental. Compare cutting rows and purchase lengths at different usable fabric widths.
 - Recalculate cuts, assembly counts and purchases from a new quilt grid.
 - Experimental — Extract cutting rows from a text PDF with page and line evidence for review.
 - Audit a cutting table and inspect individual findings even when the CLI exits successfully.
 - Resize one size, validate and select the candidate, commit and verify the exported kit.
 
-The [CLI reference and worked examples](packages/quilting/README.md) show how to pass state, validation, artifact and operation references between commands. The [capability contract](packages/quilting/src/adp_quilting/capabilities.json) defines the exact request and response fields. The [platform overview](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/4b6ef1711a040f9af9815b120792714997d471dc/docs/tasks/quilting.md) describes release verification.
+The [CLI reference and worked examples](packages/quilting/README.md) show how to pass state, validation, artifact and operation references between commands. The [capability contract](packages/quilting/src/adp_quilting/capabilities.json) defines the exact request and response fields. The [platform overview](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8/docs/tasks/quilting.md) describes release verification.
 
 ### Choose another workflow in these cases
 
@@ -100,19 +102,19 @@ The [CLI reference and worked examples](packages/quilting/README.md) show how to
 
 Use Python 3.11 or newer in a fresh virtual environment.
 
-Download the Python wheel listed below. Check its SHA-256 against the [published checksums](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/SHA256SUMS) and [release manifest](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/release-manifest.json). Run these commands in an activated virtual environment. Adjust the archive path to match its download location.
+Download the Python wheel listed below. Check its SHA-256 against the [published checksums](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/SHA256SUMS) and [release manifest](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/release-manifest.json). Run these commands in an activated virtual environment. Adjust the archive path to match its download location.
 
 ```sh
-python -m pip install ./agent_domain_quilting-0.1.0a2-py3-none-any.whl
+python -m pip install ./agent_domain_quilting-0.1.0a3-py3-none-any.whl
 adp-quilting capabilities
 ```
 
 | Archive | SHA-256 |
 | --- | --- |
-| [agent_domain_quilting-0.1.0a2-py3-none-any.whl](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/agent_domain_quilting-0.1.0a2-py3-none-any.whl) | `13b0c245efa68dc8ccd653b3643526290b64f438c38af7f3261696aafd8472ad` |
-| [agent_domain_quilting-0.1.0a2.tar.gz](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.9/agent_domain_quilting-0.1.0a2.tar.gz) | `720c62285b71757a32c961e354e5726f4cbe7c5a8e3b2f199d06e4ebe03c8a6a` |
+| [agent_domain_quilting-0.1.0a3-py3-none-any.whl](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3-py3-none-any.whl) | `b0477487b12e3c4b5d597b4070a2171da2e006289040347f402f21482c3dd5d8` |
+| [agent_domain_quilting-0.1.0a3.tar.gz](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/download/v0.1.0-alpha.10/agent_domain_quilting-0.1.0a3.tar.gz) | `8640311eb6c57652b297100d37230d31c5f129bd2f6d2be17e1f642b57410a12` |
 
-[Canonical release](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.9)
+[Canonical release](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.10)
 
 ## Test this checkout
 
