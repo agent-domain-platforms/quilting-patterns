@@ -24,7 +24,7 @@
   },
   "generator": {
     "path": "tools/build_domain_distributions.py",
-    "sha256": "29a20bbaad9a6d4652e40a33fffc1d037ee7625fb1a181d51a95f60a418244c7"
+    "sha256": "ab0376f0b6fd201f2b2c97d13c8b1ea4f6aa0b6a6148ec505e0f6918ae59e13a"
   },
   "files": {
     ".gitattributes": {
@@ -43,10 +43,10 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "README.md": {
-      "sha256": "cf5ac1331aab56b67fdf75c7f67c1d214cf270673a661020b58dd672c3bf2601"
+      "sha256": "a43b34ce8bbaa3efe8c6a222c9e9a972c325b89a9a6e91ee7e8dbfe5e439c8d3"
     },
     "capabilities.json": {
-      "sha256": "b198b7a51c4c00c6f6b968826eca3dc0668ea0f735d227faec7c4625908aa953"
+      "sha256": "916fc4d27253b3530727f47608939c6869c1d7fc8e24e7501a4145a26fe3b40e"
     },
     "examples/verified/quilting/README.md": {
       "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
@@ -89,7 +89,7 @@
       "sha256": "daf2c19c1b6d93c82630197d9a446659dc39375ec9e543544dc01a66be2f331e"
     },
     "first-check.json": {
-      "sha256": "df30937a26736259100cb800132decbd3ed6f996b78969e1588fbe6044ef5d5a"
+      "sha256": "3d21d6452b52be836202f9cd1ec0eb94ee37befe21c57606be4bb0580a949e66"
     },
     "packages/quilting/LICENSE": {
       "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
@@ -102,9 +102,9 @@
       "sha256": "3a94660cc433c3c56aebb62e8ada0e8f26b4f94672bae51289554ae594bade68"
     },
     "packages/quilting/README.md": {
-      "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
+      "source_commit": "19b845fbe2f8b7c17875456193a65ed743322352",
       "source_path": "packages/quilting/README.md",
-      "sha256": "2ff19d0db7b9990919f96414c621f7697dcf1e3f0924805035e0a0752fc0cec8"
+      "sha256": "fb23726928a0e214f983dd0cf9d39c21843870a6fccf78248fb38c9d51623a3a"
     },
     "packages/quilting/THIRD_PARTY_NOTICES.md": {
       "source_commit": "97a2e0eb0d74e0ac1db9382f36e0e327d1e75ee8",
@@ -253,6 +253,6 @@
     "inputs_path": "docs/first-checks/inputs/quilting.json",
     "inputs_sha256": "ca1c03cc5409897ac5c5997e912e330fb584909640f799b02c506d8427c16074",
     "helper": "tools/first_checks.py",
-    "helper_sha256": "d70318d15e7eb1a247021c5f523ed66a9bad2f7fea0c3d4a1c9fade78718e8e1"
+    "helper_sha256": "e52830b15e0585388f48cd398607f7c9cbe39b1f8298abc29d2573944f44bb3d"
   }
 }

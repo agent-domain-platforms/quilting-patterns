@@ -201,7 +201,7 @@
   },
   "first_check": {
     "path": "first-check.json",
-    "sha256": "df30937a26736259100cb800132decbd3ed6f996b78969e1588fbe6044ef5d5a",
+    "sha256": "3d21d6452b52be836202f9cd1ec0eb94ee37befe21c57606be4bb0580a949e66",
     "guide": "https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#your-files",
     "version_check": {
       "argv": [
